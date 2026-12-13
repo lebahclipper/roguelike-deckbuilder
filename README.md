@@ -19,7 +19,7 @@ before your light goes out.
   piles, Block, Strength, Weak, Vulnerable and Poison. The bubble above each spirit
   telegraphs its next move, and an incoming-damage forecast totals the threat against
   your Block so every Energy point is a real decision.
-- **Deckbuilding** — 29 cards across common/uncommon/rare (plus a curse), drafted 3-at-a-time
+- **Deckbuilding** — 30 cards across starter/common/uncommon/rare (plus a curse), drafted 3-at-a-time
   after fights, upgraded (+) at rest shrines and events, removed at the pedlar.
   8 relics and 3 potion types bend the rules of a run.
 - **Eleven shadow spirits** — Soot Imps, Paper Wraiths, Candle Revenants, Mirror Moths,
